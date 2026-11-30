@@ -1,0 +1,17 @@
+../Core/Src/main.c:92:5:main	1
+../Core/Src/main.c:159:9:LCD_Test	2
+../Core/Src/main.c:171:6:PCF8574_Write	1
+../Core/Src/main.c:178:6:LCD_Toggle_Enable	1
+../Core/Src/main.c:187:6:LCD_Send	1
+../Core/Src/main.c:201:6:LCD_Send_Cmd	1
+../Core/Src/main.c:207:6:LCD_Send_Data	1
+../Core/Src/main.c:212:6:LCD_Init	1
+../Core/Src/main.c:234:6:LCD_Print	2
+../Core/Src/main.c:245:6:LCD_Set_Cursor	2
+../Core/Src/main.c:252:6:LCD_Send_Nibble	1
+../Core/Src/main.c:261:9:LCD_Read_Nibble	5
+../Core/Src/main.c:281:9:Create_Byte_From_4Pins	1
+../Core/Src/main.c:296:6:SystemClock_Config	3
+../Core/Src/main.c:338:13:MX_I2C1_Init	2
+../Core/Src/main.c:372:13:MX_GPIO_Init	1
+../Core/Src/main.c:394:6:Error_Handler	1

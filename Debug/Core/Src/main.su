@@ -1,0 +1,17 @@
+../Core/Src/main.c:92:5:main	8	static
+../Core/Src/main.c:159:9:LCD_Test	8	static
+../Core/Src/main.c:171:6:PCF8574_Write	32	static
+../Core/Src/main.c:178:6:LCD_Toggle_Enable	16	static
+../Core/Src/main.c:187:6:LCD_Send	24	static
+../Core/Src/main.c:201:6:LCD_Send_Cmd	16	static
+../Core/Src/main.c:207:6:LCD_Send_Data	16	static
+../Core/Src/main.c:212:6:LCD_Init	8	static
+../Core/Src/main.c:234:6:LCD_Print	16	static
+../Core/Src/main.c:245:6:LCD_Set_Cursor	16	static
+../Core/Src/main.c:252:6:LCD_Send_Nibble	16	static
+../Core/Src/main.c:261:9:LCD_Read_Nibble	8	static
+../Core/Src/main.c:281:9:Create_Byte_From_4Pins	16	static
+../Core/Src/main.c:296:6:SystemClock_Config	88	static
+../Core/Src/main.c:338:13:MX_I2C1_Init	8	static
+../Core/Src/main.c:372:13:MX_GPIO_Init	16	static
+../Core/Src/main.c:394:6:Error_Handler	4	static,ignoring_inline_asm
